@@ -16,8 +16,5 @@ New planet added to the solar system with its own campaign, tech tree, blocks, r
 ### Rubble Faction
 Faction with it's own distinct tech and visuals, present in Grazer
 
--# Yes this is entirely a joke about Tuff terrain
-
-## Development
-Source code is available in the `src/` directory.
-
+## Code
+There is some Java code available under the `src/` directory, but a large portion of this mod was written in HJSON.

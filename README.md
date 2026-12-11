@@ -11,7 +11,7 @@ Mindustry mod that adds new content to the campaign.
 
 ## Content
 ### Grazer
-New planet added to the solar system with it's own campaign, tech tree, blocks, resources and units;
+New planet added to the solar system with its own campaign, tech tree, blocks, resources and units.
 ### Rubble Faction
 Faction with it's own distinct tech and visuals, present in Grazer.
 

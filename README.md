@@ -9,13 +9,7 @@ Mindustry mod that adds new content to the campaign.
 To use the mod, you can simply download the [.zip file](tuff-mod.zip) or install it in the mod browser.
 
 ## Content
-### Grazer
-![Grazer](images/planet.png)
-New planet added to the solar system with a new campaign, tech tree, blocks, resources and etc.
-
-### Rubble Faction
-![Rubble faction](images/rubble.png)
-Faction with its own distinct tech and visuals, present in Grazer.
+There is a new planet named Grazer with a new campaign that has a tech tree, individual sectors, and a brand new Rubble faction that is distinct from the player's faction.
 
 ## Development
 There is some Java code available under the `src/` directory, but a large portion of this mod was written in HJSON.

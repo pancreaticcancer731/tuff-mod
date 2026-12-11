@@ -1,5 +1,5 @@
 # Tuff Mod
-![Banner](images/baner.png)
+![Banner](images/mod-banner.png)
 Mindustry mod that adds new content to the campaign.
 
 > [!IMPORTANT]

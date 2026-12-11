@@ -1,0 +1,28 @@
+name: tuff-mod
+displayName: Tuff Mod
+author: ElectronicCancer
+description: '''
+In dev: some things are prone to change, this isn't finished yet.
+
+This mod adds a variety of tuff blocks, units, even a tuff faction and tuff planet with a dedicated campaign.
+All credits go to the Tuff Lord.
+'''
+
+version: beta0.1
+minGameVersion: 160
+
+main: com.tuffmod.TuffMod
+java: true
+
+contentOrder: [
+    scrap-conveyor
+    scrap-junction
+    scrap-router
+    scrap-sorter
+    inverted-scrap-sorter
+    scrap-overflow-gate
+    scrap-underflow-gate
+    scrap-bridge-conveyor
+    brick-wall
+    brick-wall-large
+]

@@ -1,8 +1,9 @@
 # Tuff Mod
+![Banner](images/Image1.png)
 Mindustry mod that adds new content to the campaign.
 
 > [!IMPORTANT]
-> This mod is still in early development, so many things are prone to change, and it may not be the best quality right now until it's done
+> This mod is still in early development, so many things are prone to change, and it may not be the best quality right now until it's done.
 
 ## Installation
 1. Download the ZIP file
@@ -12,9 +13,11 @@ Mindustry mod that adds new content to the campaign.
 
 ## Content
 ### Grazer
-New planet added to the solar system with its own campaign, tech tree, blocks, resources and units
-### Rubble Faction
-Faction with it's own distinct tech and visuals, present in Grazer
+New planet added to the solar system with a new campaign, tech tree, blocks, resources and units
+### Rubble Faction.
+![Grazer](images/Image2.png)
+Faction with it's own distinct tech and visuals, present in Grazer.
+![Rubble faction](images/Image3.png)
 
 ## Code
 There is some Java code available under the `src/` directory, but a large portion of this mod was written in HJSON.

@@ -1,5 +1,5 @@
 # Tuff Mod
-![Banner](images/Image1.png)
+![Banner](images/banner.png)
 Mindustry mod that adds new content to the campaign.
 
 > [!IMPORTANT]
@@ -13,11 +13,12 @@ Mindustry mod that adds new content to the campaign.
 
 ## Content
 ### Grazer
+![Grazer](images/planet.png)
 New planet added to the solar system with a new campaign, tech tree, blocks, resources and units
-### Rubble Faction.
-![Grazer](images/Image2.png)
-Faction with it's own distinct tech and visuals, present in Grazer.
-![Rubble faction](images/Image3.png)
 
-## Code
+### Rubble Faction.
+Faction with it's own distinct tech and visuals, present in Grazer.
+![Rubble faction](images/rubble.png)
+
+## Development
 There is some Java code available under the `src/` directory, but a large portion of this mod was written in HJSON.

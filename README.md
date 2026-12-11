@@ -5,16 +5,18 @@ Mindustry mod that adds new content to the campaign.
 > This mod is still in early development, so many things are prone to change, and it may not be the best quality right now until it's done
 
 ## Installation
-1. Download the ZIP file.
+1. Download the ZIP file
 2. Open Mindustry
 3. Import the mod through the Mods menu
 4. Restart the game
 
 ## Content
 ### Grazer
-New planet added to the solar system with its own campaign, tech tree, blocks, resources and units.
+New planet added to the solar system with its own campaign, tech tree, blocks, resources and units
 ### Rubble Faction
-Faction with it's own distinct tech and visuals, present in Grazer.
+Faction with it's own distinct tech and visuals, present in Grazer
+
+-# Yes this is entirely a joke about Tuff terrain
 
 ## Development
 Source code is available in the `src/` directory.

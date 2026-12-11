@@ -1,7 +1,8 @@
 # Tuff Mod
 Mindustry mod that adds new content to the campaign.
 
-**Important: This mod is in development, so many things are prone to change.**
+> [!IMPORTANT]
+> This mod is still in early development, so many things are prone to change, and it may not be the best quality right now until it's done
 
 ## Installation
 1. Download the ZIP file.

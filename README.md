@@ -1,12 +1,12 @@
 # Tuff Mod
 ![Banner](images/mod-banner.png)
-Mindustry mod that adds new content to the campaign.
+Mindustry mod that adds new tuff content to the campaign.
 
 > [!IMPORTANT]
 > This mod is still in early development, so many things are prone to change, and it may not be the best quality right now until it's done. Preferably, you could support the mod by starring it.
 
-## Installation
-To use the mod, you can simply download the [.zip file](tuff-mod.zip) or install it in the mod browser.
+## Download
+To use the mod, you can simply download the [.jar file](tuff-mod.jar) or install it in the mod browser.
 
 ## Content
 There is a new planet named Grazer with a new campaign that has a tech tree, individual sectors, and a brand new Rubble faction that is distinct from the player's faction.
